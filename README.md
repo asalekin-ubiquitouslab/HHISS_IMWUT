@@ -1,5 +1,11 @@
 # HHISS_IMWUT
-Code for Human Heterogeneity Invariant Stress Sensing 
+Code and data for Human Heterogeneity Invariant Stress Sensing 
+
+> 📂 **Data Availability:**  
+> The dataset used in this repository is publicly available in the [`data/`](./data) folder.  
+> Please see the detailed description below for folder structure, task definitions, and sensor information.
+
+
 ## Source code
 - `losses.py` defines the loss functions for the HHISS model, as well as for IRM, Vrex, DRO, and others.  
 - `main.py` contains the code to train the HHISS model.  
