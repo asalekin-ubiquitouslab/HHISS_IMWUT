@@ -1,9 +1,9 @@
 # HHISS_IMWUT
 Code and data for Human Heterogeneity Invariant Stress Sensing 
 
-> 📂 **Data Availability:**  
-> The dataset used in this repository is publicly available in the [`data/`](./data) folder.  
-> Please see the detailed description below for folder structure, task definitions, and sensor information.
+#📂 **Data Availability:**  
+The dataset used in this repository is publicly available in the [`data/`](./data) folder.  
+Please see the detailed description below for folder structure, task definitions, and sensor information.
 
 
 ## Source code
