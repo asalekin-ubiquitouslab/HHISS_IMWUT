@@ -1,6 +1,6 @@
 # HHISS Control Dataset
 
-The **HHISS Control Dataset** contains multimodal physiological data collected from healthy participants during a controlled stress-induction study using the [Empatica E4 wristband](http://www.empatica.com/research/e4/).  
+The **HHISS Control Dataset** contains multimodal physiological data collected from 46 healthy participants during a controlled stress-induction study using the [Empatica E4 wristband](http://www.empatica.com/research/e4/).  
 
 Each participant folder is named using the format:
 
