@@ -45,7 +45,7 @@ Each CSV file includes two categorical columns:
 
 ## Experimental Tasks
 
-Following prior work [[5](#references), [136](#references), [146](#references)], the protocol incorporated a sequence of tasks designed to elicit varying levels of psychophysiological arousal.
+Following prior work, the protocol incorporated a sequence of tasks designed to elicit varying levels of psychophysiological arousal.
 
 ### 🩵 Non-stress (Calm) Tasks
 | Task | Description |
